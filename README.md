@@ -1,6 +1,6 @@
 # PXRD GUI
 
-A Python desktop GUI for plotting, customizing and exporting powder X-ray diffraction patterns.
+A Python desktop GUI for plotting, customizing and exporting PXRD very easily.
 
 ## Install and run
 
