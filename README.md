@@ -37,7 +37,7 @@ Set figure width and height for the final output. PNG uses the selected DPI; SVG
 
 ## Included scripts
 
-Run `PXRD_GUI.py` for the original GUI. `PXRD_GUI__2_.py` is the additional GUI version previously stored alongside it; both files are preserved unchanged.
+Run `PXRD_GUI.py` for the original GUI. `PXRD_GUI__2_.py` hopefully fixes bugs in label position.
 
 ## Related projects
 
